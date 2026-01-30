@@ -1,69 +1,337 @@
-# Logs
-logs
+# ===================================
+# FICHIERS GÉNÉRÉS AUTOMATIQUEMENT
+# ===================================
+
+# Dépendances
+node_modules/
+
+# Build / Production
+dist/
+build/
+.output/
+.nuxt/
+.next/
+
+# Cache Firebase
+.firebase/
+*.cache
+
+# Vite cache
+.vite/
+
+# ===================================
+# LOGS & DEBUG
+# ===================================
+
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 firebase-debug.log*
 firebase-debug.*.log*
+pglite-debug.log
 
-# Firebase cache
-.firebase/
+# ===================================
+# FICHIERS SENSIBLES
+# ===================================
 
-# Firebase config
+# Variables d'environnement
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
 
-# Uncomment this if you'd like others to create their own Firebase project.
-# For a team working on the same Firebase project(s), it is recommended to leave
-# it commented so all members can deploy to the same project(s) in .firebaserc.
-# .firebaserc
+# Clés Firebase (NE JAMAIS COMMITER)
+firebase-service-account.json
+**/firebase-service-account.json
+serviceAccountKey.json
 
-# Runtime data
-pids
+# ===================================
+# FICHIERS SYSTÈME
+# ===================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ===================================
+# IDE / ÉDITEURS
+# ===================================
+
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# VS Code (garder .vscode pour les configs partagées)
+# .vscode/
+
+# ===================================
+# TESTS & COUVERTURE
+# ===================================
+
+coverage/
+.nyc_output/
+*.lcov
+
+# ===================================
+# SCRIPTS DE MAINTENANCE (non nécessaires au runtime)
+# ===================================
+
+# Scripts d'ajout de traductions
+add-*.cjs
+add-*.mjs
+add-*.js
+!add-*.example.js
+
+# Scripts d'analyse
+analyze-*.cjs
+analyze-*.mjs
+analyze-*.js
+
+# Scripts de vérification
+check-*.cjs
+check-*.mjs
+check-*.js
+verify-*.cjs
+verify-*.mjs
+verify-*.js
+validate-*.cjs
+validate-*.mjs
+validate-*.js
+
+# Scripts de nettoyage
+clean-*.cjs
+clean-*.mjs
+clean-*.js
+cleanup-*.cjs
+cleanup-*.mjs
+cleanup-*.js
+
+# Scripts de correction
+fix-*.cjs
+fix-*.mjs
+fix-*.js
+correct-*.cjs
+correct-*.js
+repair-*.cjs
+
+# Scripts de création/migration
+create-*.cjs
+create-*.mjs
+create-*.js
+migrate-*.cjs
+migrate-*.mjs
+migrate-*.js
+
+# Scripts de diagnostic
+diagnostic-*.cjs
+diagnostic-*.mjs
+diagnostic-*.js
+
+# Scripts de test (à la racine)
+test-*.cjs
+test-*.mjs
+test-*.js
+testPrices.js
+
+# Scripts divers de maintenance
+delete-*.cjs
+delete-*.mjs
+delete-*.js
+deleteAllProducts.cjs
+force-*.cjs
+force-*.mjs
+force-*.js
+generate-*.cjs
+rebuild-*.cjs
+reconstruct-*.cjs
+recreate-*.cjs
+replace-*.cjs
+reset-*.cjs
+reset-*.js
+restore-*.cjs
+scan-*.cjs
+sync-*.cjs
+sync-*.mjs
+update-*.mjs
+switch-*.mjs
+
+# Scripts spécifiques
+auto-*.cjs
+auto-*.js
+browser-cache-cleanup-guide.cjs
+complete-*.cjs
+console-delete-smartphones.js
+debug-*.js
+debug-*.mjs
+demo-creation-process.mjs
+detect-*.cjs
+diagnosePrices.cjs
+direct-firebase-test.js
+emergency-admin-creation.js
+execute-*.cjs
+execute-*.js
+final-*.cjs
+final-*.js
+find-*.cjs
+firebase-diagnostic*.js
+firebase-diagnostic*.mjs
+guide-service-account.mjs
+investigate-missing-products.js
+list-all-products.mjs
+menu-principal.mjs
+npm-*.cjs
+preview-*.cjs
+product-translation-report.cjs
+production-*.js
+production-*.mjs
+products-translations-summary.cjs
+quick-*.js
+quick-*.mjs
+rapport-*.cjs
+resolution-report.cjs
+restaure-*.cjs
+safe-clean-firestore.js
+setup-firebase-config.mjs
+start-production-setup.mjs
+supplier-translation-report.cjs
+ultimate-user-system.js
+RAPPORT_FINAL_TRADUCTIONS_PRODUITS.cjs
+addAffordableProducts.cjs
+addMoreAffordableProducts.cjs
+addProfessionalProducts.cjs
+
+# ===================================
+# FICHIERS DE RAPPORTS/ANALYSE JSON
+# ===================================
+
+admin-missing-keys.json
+admin-syntax-fixes.json
+admin-tabs-scan-results.json
+admin-translation-mapping.json
+RAPPORT_CLES_MANQUANTES_PRODUITS.json
+
+# ===================================
+# DOCUMENTATION NON ESSENTIELLE
+# ===================================
+
+# Rapports de corrections (garder README.md principal)
+CORRECTION*.md
+CORRECTIONS*.md
+DIAGNOSTIC*.md
+DEMONSTRATION*.md
+DESACTIVATION*.md
+ETAPES*.md
+FINAL*.md
+FIREBASE*.md
+GESTION*.md
+GOOGLE*.md
+GUIDE*.md
+!GUIDE_UTILISATEUR.md
+INTEGRATION*.md
+MIGRATION*.md
+MISSION*.md
+MODAL*.md
+NETTOYAGE*.md
+PAGE*.md
+PAGES*.md
+PROBLEME*.md
+PROFIL*.md
+QUICK*.md
+RAPPORT*.md
+README-DELETE-SCRIPTS.md
+README_PRODUCTION_USERS.md
+REALTIME*.md
+RESOLUTION*.md
+SOLUTION*.md
+SUPPRESSION*.md
+SYNCHRONISATION*.md
+TRADUCTION*.md
+VERIFICATION*.md
+
+# ===================================
+# FICHIERS DE TEST HTML
+# ===================================
+
+test-*.html
+diagnostic-*.html
+
+# ===================================
+# SCRIPTS BATCH/SHELL DE MAINTENANCE
+# ===================================
+
+configure-env.bat
+deploy-production.ps1
+deploy-production.sh
+fix-translations.ps1
+start-dev.bat
+start-dev.ps1
+start-npm.bat
+start-server.bat
+
+# ===================================
+# FICHIERS BACKUP
+# ===================================
+
+*.backup
+*.bak
+*.old
+firestore.rules.backup
+firestore.rules.dev
+
+# ===================================
+# DOSSIER DUPLIQUÉ
+# ===================================
+
+ChineTonUsine_Bolt alt3/
+
+# ===================================
+# AUTRES
+# ===================================
+
+# Fichiers compressés
+*.tgz
+*.tar.gz
+*.zip
+
+# REPL history
+.node_repl_history
+
+# Yarn
+.yarn-integrity
+
+# Optional npm cache
+.npm
+
+# ESLint cache
+.eslintcache
+
+# DataConnect
+.dataconnect
+
+# PID files
+pids/
 *.pid
 *.seed
 *.pid.lock
 
-# Directory for instrumented libs generated by jscoverage/JSCover
-lib-cov
-
-# Coverage directory used by tools like istanbul
-coverage
-
-# nyc test coverage
-.nyc_output
-
-# Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
+# Runtime data
 .grunt
-
-# Bower dependency directory (https://bower.io/)
-bower_components
-
-# node-waf configuration
 .lock-wscript
-
-# Compiled binary addons (http://nodejs.org/api/addons.html)
+lib-cov
+bower_components
 build/Release
-
-# Dependency directories
-node_modules/
-
-# Optional npm cache directory
-.npm
-
-# Optional eslint cache
-.eslintcache
-
-# Optional REPL history
-.node_repl_history
-
-# Output of 'npm pack'
-*.tgz
-
-# Yarn Integrity file
-.yarn-integrity
-
-# dotenv environment variables file
-.env
-
-# dataconnect generated files
-.dataconnect
