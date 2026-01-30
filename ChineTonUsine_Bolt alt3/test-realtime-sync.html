@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Synchronisation Temps Réel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .log {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            max-height: 400px;
+            overflow-y: auto;
+            font-family: monospace;
+            font-size: 12px;
+        }
+
+        .success {
+            color: #28a745;
+        }
+
+        .error {
+            color: #dc3545;
+        }
+
+        .info {
+            color: #17a2b8;
+        }
+
+        .warning {
+            color: #ffc107;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🧪 Test de Synchronisation Temps Réel</h1>
+        <p>Ce test vérifie la communication en temps réel entre les pages produit et le dashboard.</p>
+
+        <div style="margin-bottom: 20px;">
+            <button onclick="simulateQuoteUpdate()">🔄 Simuler Ajout de Produit</button>
+            <button onclick="testCustomEvent()">📢 Test Événement Personnalisé</button>
+            <button onclick="testLocalStorage()">💾 Test localStorage</button>
+            <button onclick="clearLog()">🗑️ Effacer Log</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>📋 Log des Événements</h2>
+        <div id="log" class="log"></div>
+    </div>
+
+    <div class="container">
+        <h2>📖 Instructions</h2>
+        <ol>
+            <li>Ouvrez votre application sur <a href="http://localhost:5175" target="_blank">http://localhost:5175</a>
+            </li>
+            <li>Connectez-vous et allez sur le dashboard</li>
+            <li>Gardez cette page de test ouverte dans un autre onglet</li>
+            <li>Cliquez sur "Simuler Ajout de Produit" pour tester la synchronisation</li>
+            <li>Vérifiez que le dashboard se met à jour automatiquement</li>
+        </ol>
+    </div>
+
+    <script>
+        function log(message, type = 'info') {
+            const logDiv = document.getElementById('log');
+            const timestamp = new Date().toLocaleTimeString();
+            const className = type;
+            const emoji = {
+                'success': '✅',
+                'error': '❌',
+                'info': 'ℹ️',
+                'warning': '⚠️'
+            }[type] || 'ℹ️';
+
+            logDiv.innerHTML += `<div class="${className}">[${timestamp}] ${emoji} ${message}</div>`;
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+
+        function clearLog() {
+            document.getElementById('log').innerHTML = '';
+            log('Log effacé', 'info');
+        }
+
+        function simulateQuoteUpdate() {
+            log('🚀 Début de la simulation d\'ajout de produit...', 'info');
+
+            // Simuler un produit ajouté
+            const productData = {
+                productId: 'test-' + Date.now(),
+                name: 'Produit Test Temps Réel',
+                price: 99.99,
+                quantity: 1,
+                supplier: 'Fournisseur Test',
+                timestamp: new Date().toISOString()
+            };
+
+            // 1. Mettre à jour localStorage
+            try {
+                localStorage.setItem('lastQuoteUpdate', Date.now().toString());
+                localStorage.setItem('lastAddedProduct', JSON.stringify(productData));
+                log('💾 localStorage mis à jour avec succès', 'success');
+            } catch (error) {
+                log('❌ Erreur localStorage: ' + error.message, 'error');
+            }
+
+            // 2. Envoyer l'événement personnalisé
+            try {
+                const event = new CustomEvent('quoteUpdated', {
+                    detail: {
+                        action: 'add',
+                        product: productData,
+                        source: 'test-page',
+                        timestamp: Date.now()
+                    }
+                });
+
+                window.dispatchEvent(event);
+                log('📢 Événement "quoteUpdated" envoyé avec succès', 'success');
+                log('📦 Données du produit: ' + JSON.stringify(productData, null, 2), 'info');
+            } catch (error) {
+                log('❌ Erreur événement: ' + error.message, 'error');
+            }
+
+            log('✅ Simulation terminée - Vérifiez le dashboard!', 'success');
+        }
+
+        function testCustomEvent() {
+            log('🧪 Test de l\'événement personnalisé...', 'info');
+
+            const testEvent = new CustomEvent('quoteUpdated', {
+                detail: {
+                    action: 'test',
+                    message: 'Test de communication',
+                    timestamp: Date.now()
+                }
+            });
+
+            window.dispatchEvent(testEvent);
+            log('📢 Événement de test envoyé', 'success');
+        }
+
+        function testLocalStorage() {
+            log('🧪 Test du localStorage...', 'info');
+
+            try {
+                const testKey = 'lastQuoteUpdate';
+                const testValue = Date.now().toString();
+
+                localStorage.setItem(testKey, testValue);
+                log('💾 Valeur écrite dans localStorage: ' + testValue, 'success');
+
+                const readValue = localStorage.getItem(testKey);
+                log('📖 Valeur lue depuis localStorage: ' + readValue, 'success');
+
+                if (testValue === readValue) {
+                    log('✅ Test localStorage réussi!', 'success');
+                } else {
+                    log('❌ Test localStorage échoué!', 'error');
+                }
+            } catch (error) {
+                log('❌ Erreur test localStorage: ' + error.message, 'error');
+            }
+        }
+
+        // Écouter les événements pour vérifier qu'ils fonctionnent
+        window.addEventListener('quoteUpdated', function (event) {
+            log('👂 Événement "quoteUpdated" reçu: ' + JSON.stringify(event.detail), 'success');
+        });
+
+        window.addEventListener('storage', function (event) {
+            if (event.key === 'lastQuoteUpdate') {
+                log('👂 Changement localStorage détecté: ' + event.newValue, 'success');
+            }
+        });
+
+        // Log initial
+        log('🔧 Page de test initialisée et prête', 'info');
+        log('👂 Écouteurs d\'événements configurés', 'info');
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Images Unsplash</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .test-image {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            margin: 10px;
+            border: 2px solid #ccc;
+        }
+
+        .error {
+            border-color: red;
+        }
+
+        .success {
+            border-color: green;
+        }
+
+        .status {
+            font-size: 12px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Test de Connectivité Images Unsplash</h1>
+
+    <div id="test-container">
+        <!-- Les images seront ajoutées ici -->
+    </div>
+
+    <script>
+        const testUrls = [
+            'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1585979542925-f4c7c52b1c1c?w=800&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1609592806003-c8b24c4e16db?w=800&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1556656793-08538906a9f8?w=800&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&h=800&fit=crop'
+        ];
+
+        const container = document.getElementById('test-container');
+
+        testUrls.forEach((url, index) => {
+            const div = document.createElement('div');
+            div.style.display = 'inline-block';
+            div.style.margin = '10px';
+            div.style.textAlign = 'center';
+
+            const img = document.createElement('img');
+            img.src = url;
+            img.className = 'test-image';
+            img.alt = `Test image ${index + 1}`;
+
+            const status = document.createElement('div');
+            status.className = 'status';
+            status.textContent = `Test ${index + 1}: Chargement...`;
+
+            img.onload = () => {
+                img.classList.add('success');
+                status.textContent = `Test ${index + 1}: ✅ OK`;
+                status.style.color = 'green';
+                console.log(`✅ Image ${index + 1} chargée:`, url);
+            };
+
+            img.onerror = () => {
+                img.classList.add('error');
+                status.textContent = `Test ${index + 1}: ❌ Erreur`;
+                status.style.color = 'red';
+                console.log(`❌ Erreur image ${index + 1}:`, url);
+            };
+
+            div.appendChild(img);
+            div.appendChild(status);
+            container.appendChild(div);
+        });
+    </script>
+</body>
+
+</html>

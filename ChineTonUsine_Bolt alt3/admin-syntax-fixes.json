@@ -1,0 +1,1710 @@
+{
+    "timestamp": "2025-07-22T01:14:44.233Z",
+    "totalCorrections": 284,
+    "corrections": [
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('tout.marquer.comme.lu') in HTML without {}",
+            "fix": "{t('tout.marquer.comme.lu')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('critiques') in HTML without {}",
+            "fix": "{t('critiques')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('avertissements') in HTML without {}",
+            "fix": "{t('avertissements')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('informations') in HTML without {}",
+            "fix": "{t('informations')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('non.lues') in HTML without {}",
+            "fix": "{t('non.lues')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('tous.les.types') in HTML without {}",
+            "fix": "{t('tous.les.types')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('erreurs') in HTML without {}",
+            "fix": "{t('erreurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('avertissements') in HTML without {}",
+            "fix": "{t('avertissements')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('informations') in HTML without {}",
+            "fix": "{t('informations')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('succs') in HTML without {}",
+            "fix": "{t('succs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('toutes.priorits') in HTML without {}",
+            "fix": "{t('toutes.priorits')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('critique') in HTML without {}",
+            "fix": "{t('critique')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('elevee') in HTML without {}",
+            "fix": "{t('elevee')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('moyenne') in HTML without {}",
+            "fix": "{t('moyenne')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('faible') in HTML without {}",
+            "fix": "{t('faible')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('non.lues.seulement') in HTML without {}",
+            "fix": "{t('non.lues.seulement')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('chargement.alertes') in HTML without {}",
+            "fix": "{t('chargement.alertes')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('aucune.alerte') in HTML without {}",
+            "fix": "{t('aucune.alerte')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\AlertsPage.tsx",
+            "error": "t('nouveau') in HTML without {}",
+            "fix": "{t('nouveau')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('containers.title') in HTML without {}",
+            "fix": "{t('containers.title')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('nouveau.conteneur') in HTML without {}",
+            "fix": "{t('nouveau.conteneur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('total') in HTML without {}",
+            "fix": "{t('total')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('actifs') in HTML without {}",
+            "fix": "{t('actifs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('ferms') in HTML without {}",
+            "fix": "{t('ferms')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('capacit.totale') in HTML without {}",
+            "fix": "{t('capacit.totale')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('liste.des.conteneurs') in HTML without {}",
+            "fix": "{t('liste.des.conteneurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('nom') in HTML without {}",
+            "fix": "{t('nom')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('itinraire') in HTML without {}",
+            "fix": "{t('itinraire')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('capacit') in HTML without {}",
+            "fix": "{t('capacit')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('statut') in HTML without {}",
+            "fix": "{t('statut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('dpart.estim') in HTML without {}",
+            "fix": "{t('dpart.estim')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('actions') in HTML without {}",
+            "fix": "{t('actions')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('nom.du.conteneur') in HTML without {}",
+            "fix": "{t('nom.du.conteneur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('lieu.de.dpart') in HTML without {}",
+            "fix": "{t('lieu.de.dpart')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('date.de.dpart.estime') in HTML without {}",
+            "fix": "{t('date.de.dpart.estime')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('statut') in HTML without {}",
+            "fix": "{t('statut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('actif') in HTML without {}",
+            "fix": "{t('actif')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('ferm') in HTML without {}",
+            "fix": "{t('ferm')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+            "error": "t('annuler') in HTML without {}",
+            "fix": "{t('annuler')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('total') in HTML without {}",
+            "fix": "{t('total')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('admins') in HTML without {}",
+            "fix": "{t('admins')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('fournisseurs') in HTML without {}",
+            "fix": "{t('fournisseurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('clients') in HTML without {}",
+            "fix": "{t('clients')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('actifs') in HTML without {}",
+            "fix": "{t('actifs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('gestion.utilisateurs') in HTML without {}",
+            "fix": "{t('gestion.utilisateurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('gerer.tous.utilisateurs') in HTML without {}",
+            "fix": "{t('gerer.tous.utilisateurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('nouvel.utilisateur') in HTML without {}",
+            "fix": "{t('nouvel.utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('synchroniser') in HTML without {}",
+            "fix": "{t('synchroniser')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('chargement.utilisateurs') in HTML without {}",
+            "fix": "{t('chargement.utilisateurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('aucun.utilisateur.trouve') in HTML without {}",
+            "fix": "{t('aucun.utilisateur.trouve')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('utilisateur') in HTML without {}",
+            "fix": "{t('utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('role') in HTML without {}",
+            "fix": "{t('role')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('statut') in HTML without {}",
+            "fix": "{t('statut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('derniere.connexion') in HTML without {}",
+            "fix": "{t('derniere.connexion')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('date.creation') in HTML without {}",
+            "fix": "{t('date.creation')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('actions') in HTML without {}",
+            "fix": "{t('actions')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('actif') in HTML without {}",
+            "fix": "{t('actif')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('jamais') in HTML without {}",
+            "fix": "{t('jamais')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('ajouter.un.nouvel.utilisateur') in HTML without {}",
+            "fix": "{t('ajouter.un.nouvel.utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('ajouter') in HTML without {}",
+            "fix": "{t('ajouter')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('modifier.utilisateur') in HTML without {}",
+            "fix": "{t('modifier.utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('mettre.jour') in HTML without {}",
+            "fix": "{t('mettre.jour')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('confirmer.la.suppression') in HTML without {}",
+            "fix": "{t('confirmer.la.suppression')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('annuler') in HTML without {}",
+            "fix": "{t('annuler')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('supprimer') in HTML without {}",
+            "fix": "{t('supprimer')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('administration') in HTML without {}",
+            "fix": "{t('administration')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('ajouter.un.nouvel.utilisateur') in HTML without {}",
+            "fix": "{t('ajouter.un.nouvel.utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('ajouter') in HTML without {}",
+            "fix": "{t('ajouter')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('modifier.utilisateur') in HTML without {}",
+            "fix": "{t('modifier.utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('mettre.jour') in HTML without {}",
+            "fix": "{t('mettre.jour')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('confirmer.la.suppression') in HTML without {}",
+            "fix": "{t('confirmer.la.suppression')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('annuler') in HTML without {}",
+            "fix": "{t('annuler')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": "t('supprimer') in HTML without {}",
+            "fix": "{t('supprimer')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": " t('annuler')</Button>",
+            "fix": " {t('annuler')}</Button>",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": " t('annuler')</Button>",
+            "fix": " {t('annuler')}</Button>",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": " t('annuler')</Button>",
+            "fix": " {t('annuler')}</Button>",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DashboardPage.tsx",
+            "error": " t('annuler')</Button>",
+            "fix": " {t('annuler')}</Button>",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('gestion.de.la.base.de.donnes') in HTML without {}",
+            "fix": "{t('gestion.de.la.base.de.donnes')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('taille.totale') in HTML without {}",
+            "fix": "{t('taille.totale')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('tables') in HTML without {}",
+            "fix": "{t('tables')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('enregistrements') in HTML without {}",
+            "fix": "{t('enregistrements')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('connexions') in HTML without {}",
+            "fix": "{t('connexions')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('statut.du.serveur') in HTML without {}",
+            "fix": "{t('statut.du.serveur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('uptime') in HTML without {}",
+            "fix": "{t('uptime')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('dernire.sauvegarde') in HTML without {}",
+            "fix": "{t('dernire.sauvegarde')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('prochaine.sauvegarde') in HTML without {}",
+            "fix": "{t('prochaine.sauvegarde')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('serveur.en.ligne') in HTML without {}",
+            "fix": "{t('serveur.en.ligne')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('sauvegardes') in HTML without {}",
+            "fix": "{t('sauvegardes')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('crer.une.sauvegarde') in HTML without {}",
+            "fix": "{t('crer.une.sauvegarde')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('nom.du.fichier') in HTML without {}",
+            "fix": "{t('nom.du.fichier')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('taille') in HTML without {}",
+            "fix": "{t('taille')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('date') in HTML without {}",
+            "fix": "{t('date')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('type') in HTML without {}",
+            "fix": "{t('type')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('statut') in HTML without {}",
+            "fix": "{t('statut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('actions') in HTML without {}",
+            "fix": "{t('actions')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('table') in HTML without {}",
+            "fix": "{t('table')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('enregistrements') in HTML without {}",
+            "fix": "{t('enregistrements')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('taille') in HTML without {}",
+            "fix": "{t('taille')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('dernire.mise.jour') in HTML without {}",
+            "fix": "{t('dernire.mise.jour')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DatabasePage.tsx",
+            "error": "t('statut') in HTML without {}",
+            "fix": "{t('statut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('gestion.des.documents') in HTML without {}",
+            "fix": "{t('gestion.des.documents')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('tlcharger.un.document') in HTML without {}",
+            "fix": "{t('tlcharger.un.document')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('total') in HTML without {}",
+            "fix": "{t('total')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('publics') in HTML without {}",
+            "fix": "{t('publics')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('tlchargements') in HTML without {}",
+            "fix": "{t('tlchargements')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('taille.totale') in HTML without {}",
+            "fix": "{t('taille.totale')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('tous.les.types') in HTML without {}",
+            "fix": "{t('tous.les.types')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('contrat') in HTML without {}",
+            "fix": "{t('contrat')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('facture') in HTML without {}",
+            "fix": "{t('facture')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('certificat') in HTML without {}",
+            "fix": "{t('certificat')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('rapport') in HTML without {}",
+            "fix": "{t('rapport')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('autre') in HTML without {}",
+            "fix": "{t('autre')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('public') in HTML without {}",
+            "fix": "{t('public')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('voir') in HTML without {}",
+            "fix": "{t('voir')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\DocumentsPage.tsx",
+            "error": "t('tlcharger') in HTML without {}",
+            "fix": "{t('tlcharger')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('modration') in HTML without {}",
+            "fix": "{t('modration')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('en.attente') in HTML without {}",
+            "fix": "{t('en.attente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('approuvs') in HTML without {}",
+            "fix": "{t('approuvs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('rejets') in HTML without {}",
+            "fix": "{t('rejets')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('priorit.leve') in HTML without {}",
+            "fix": "{t('priorit.leve')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('tous.les.types') in HTML without {}",
+            "fix": "{t('tous.les.types')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('utilisateur') in HTML without {}",
+            "fix": "{t('utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('produit') in HTML without {}",
+            "fix": "{t('produit')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('avis') in HTML without {}",
+            "fix": "{t('avis')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('message') in HTML without {}",
+            "fix": "{t('message')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('tous.les.statuts') in HTML without {}",
+            "fix": "{t('tous.les.statuts')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('en.attente') in HTML without {}",
+            "fix": "{t('en.attente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('approuv') in HTML without {}",
+            "fix": "{t('approuv')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('rejet') in HTML without {}",
+            "fix": "{t('rejet')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('voir') in HTML without {}",
+            "fix": "{t('voir')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('approuver') in HTML without {}",
+            "fix": "{t('approuver')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ModerationPage.tsx",
+            "error": "t('rejeter') in HTML without {}",
+            "fix": "{t('rejeter')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('gestion.des.commandes') in HTML without {}",
+            "fix": "{t('gestion.des.commandes')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('total') in HTML without {}",
+            "fix": "{t('total')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('en.attente') in HTML without {}",
+            "fix": "{t('en.attente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('expdies') in HTML without {}",
+            "fix": "{t('expdies')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('livres') in HTML without {}",
+            "fix": "{t('livres')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('revenus') in HTML without {}",
+            "fix": "{t('revenus')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('tous.les.statuts') in HTML without {}",
+            "fix": "{t('tous.les.statuts')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('en.attente') in HTML without {}",
+            "fix": "{t('en.attente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('confirme') in HTML without {}",
+            "fix": "{t('confirme')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('expdie') in HTML without {}",
+            "fix": "{t('expdie')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('livre') in HTML without {}",
+            "fix": "{t('livre')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('annule') in HTML without {}",
+            "fix": "{t('annule')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('commande') in HTML without {}",
+            "fix": "{t('commande')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('client') in HTML without {}",
+            "fix": "{t('client')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('fournisseur') in HTML without {}",
+            "fix": "{t('fournisseur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('produits') in HTML without {}",
+            "fix": "{t('produits')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('montant') in HTML without {}",
+            "fix": "{t('montant')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('statut') in HTML without {}",
+            "fix": "{t('statut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('date') in HTML without {}",
+            "fix": "{t('date')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\OrdersPage.tsx",
+            "error": "t('actions') in HTML without {}",
+            "fix": "{t('actions')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('accs.refus') in HTML without {}",
+            "fix": "{t('accs.refus')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('permissions.admin') in HTML without {}",
+            "fix": "{t('permissions.admin')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('chargement.donnees') in HTML without {}",
+            "fix": "{t('chargement.donnees')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('tlcharger.les.identifiants') in HTML without {}",
+            "fix": "{t('tlcharger.les.identifiants')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('actualiser') in HTML without {}",
+            "fix": "{t('actualiser')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('total.utilisateurs') in HTML without {}",
+            "fix": "{t('total.utilisateurs')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('administrateurs') in HTML without {}",
+            "fix": "{t('administrateurs')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('utilisateurs.actifs') in HTML without {}",
+            "fix": "{t('utilisateurs.actifs')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('fournisseurs') in HTML without {}",
+            "fix": "{t('fournisseurs')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('utilisateurs.essentiels') in HTML without {}",
+            "fix": "{t('utilisateurs.essentiels')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('crer.comptes.essentiels') in HTML without {}",
+            "fix": "{t('crer.comptes.essentiels')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('purge.complte') in HTML without {}",
+            "fix": "{t('purge.complte')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('purger.tous.les.utilisateurs') in HTML without {}",
+            "fix": "{t('purger.tous.les.utilisateurs')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('crer.un.utilisateur') in HTML without {}",
+            "fix": "{t('crer.un.utilisateur')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('client') in HTML without {}",
+            "fix": "{t('client')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('fournisseur') in HTML without {}",
+            "fix": "{t('fournisseur')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('administrateur') in HTML without {}",
+            "fix": "{t('administrateur')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('sourceur') in HTML without {}",
+            "fix": "{t('sourceur')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('influenceur') in HTML without {}",
+            "fix": "{t('influenceur')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('entreprise') in HTML without {}",
+            "fix": "{t('entreprise')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('tlphone') in HTML without {}",
+            "fix": "{t('tlphone')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('annuler') in HTML without {}",
+            "fix": "{t('annuler')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+            "error": "t('crer.utilisateur') in HTML without {}",
+            "fix": "{t('crer.utilisateur')}",
+            "line": 2
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('rapports.et.analyses') in HTML without {}",
+            "fix": "{t('rapports.et.analyses')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('exporter') in HTML without {}",
+            "fix": "{t('exporter')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('revenus.totaux') in HTML without {}",
+            "fix": "{t('revenus.totaux')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('periode.precedente') in HTML without {}",
+            "fix": "{t('periode.precedente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('commandes') in HTML without {}",
+            "fix": "{t('commandes')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('periode.precedente') in HTML without {}",
+            "fix": "{t('periode.precedente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('utilisateurs') in HTML without {}",
+            "fix": "{t('utilisateurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('periode.precedente') in HTML without {}",
+            "fix": "{t('periode.precedente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('fournisseurs') in HTML without {}",
+            "fix": "{t('fournisseurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('periode.precedente') in HTML without {}",
+            "fix": "{t('periode.precedente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('top.fournisseurs') in HTML without {}",
+            "fix": "{t('top.fournisseurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\ReportsPage.tsx",
+            "error": "t('activit.rcente') in HTML without {}",
+            "fix": "{t('activit.rcente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('nom.du.site') in HTML without {}",
+            "fix": "{t('nom.du.site')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('description.du.site') in HTML without {}",
+            "fix": "{t('description.du.site')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('mode.maintenance') in HTML without {}",
+            "fix": "{t('mode.maintenance')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('inscriptions.ouvertes') in HTML without {}",
+            "fix": "{t('inscriptions.ouvertes')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('notifications.email') in HTML without {}",
+            "fix": "{t('notifications.email')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('notifications.sms') in HTML without {}",
+            "fix": "{t('notifications.sms')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('langue.par.dfaut') in HTML without {}",
+            "fix": "{t('langue.par.dfaut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('franais') in HTML without {}",
+            "fix": "{t('franais')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('english') in HTML without {}",
+            "fix": "{t('english')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('espaol') in HTML without {}",
+            "fix": "{t('espaol')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('devise.par.dfaut') in HTML without {}",
+            "fix": "{t('devise.par.dfaut')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('types.de.fichiers.autoriss') in HTML without {}",
+            "fix": "{t('types.de.fichiers.autoriss')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('politiques.de.mots.de.passe') in HTML without {}",
+            "fix": "{t('politiques.de.mots.de.passe')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('recommande.8.caracteres') in HTML without {}",
+            "fix": "{t('recommande.8.caracteres')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('majuscules.requises') in HTML without {}",
+            "fix": "{t('majuscules.requises')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('au.moins.une.lettre.majuscule') in HTML without {}",
+            "fix": "{t('au.moins.une.lettre.majuscule')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('chiffres.requis') in HTML without {}",
+            "fix": "{t('chiffres.requis')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('au.moins.un.chiffre') in HTML without {}",
+            "fix": "{t('au.moins.un.chiffre')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('symboles.requis') in HTML without {}",
+            "fix": "{t('symboles.requis')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('au.moins.un.caractre.spcial') in HTML without {}",
+            "fix": "{t('au.moins.un.caractre.spcial')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('authentification.2fa') in HTML without {}",
+            "fix": "{t('authentification.2fa')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('protection.contre.les.attaques') in HTML without {}",
+            "fix": "{t('protection.contre.les.attaques')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('tentatives.de.connexion.maximum') in HTML without {}",
+            "fix": "{t('tentatives.de.connexion.maximum')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('avant.verrouillage.du.compte') in HTML without {}",
+            "fix": "{t('avant.verrouillage.du.compte')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('aprs.checs.de.connexion') in HTML without {}",
+            "fix": "{t('aprs.checs.de.connexion')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('protection.force.brute') in HTML without {}",
+            "fix": "{t('protection.force.brute')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('detection.attaques') in HTML without {}",
+            "fix": "{t('detection.attaques')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('captcha.activ') in HTML without {}",
+            "fix": "{t('captcha.activ')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('aprs.checs.de.connexion') in HTML without {}",
+            "fix": "{t('aprs.checs.de.connexion')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('controle.acces') in HTML without {}",
+            "fix": "{t('controle.acces')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('liste.blanche.ip') in HTML without {}",
+            "fix": "{t('liste.blanche.ip')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('restreindre.ip') in HTML without {}",
+            "fix": "{t('restreindre.ip')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('formats.ip.supportes') in HTML without {}",
+            "fix": "{t('formats.ip.supportes')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('connexions.securisees') in HTML without {}",
+            "fix": "{t('connexions.securisees')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('alertes.de.scurit') in HTML without {}",
+            "fix": "{t('alertes.de.scurit')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('notifications.en.temps.rel') in HTML without {}",
+            "fix": "{t('notifications.en.temps.rel')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('sessions.administrateur') in HTML without {}",
+            "fix": "{t('sessions.administrateur')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('sessions.courtes.admin') in HTML without {}",
+            "fix": "{t('sessions.courtes.admin')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('recommandations.de.scurit') in HTML without {}",
+            "fix": "{t('recommandations.de.scurit')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('activer.2fa.admin') in HTML without {}",
+            "fix": "{t('activer.2fa.admin')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('limiter.tentatives') in HTML without {}",
+            "fix": "{t('limiter.tentatives')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('liste.blanche.ip') in HTML without {}",
+            "fix": "{t('liste.blanche.ip')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('surveiller.alertes') in HTML without {}",
+            "fix": "{t('surveiller.alertes')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('statistiques.securite.24h') in HTML without {}",
+            "fix": "{t('statistiques.securite.24h')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('tentatives.bloques') in HTML without {}",
+            "fix": "{t('tentatives.bloques')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('ip.suspectes') in HTML without {}",
+            "fix": "{t('ip.suspectes')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('sessions.actives') in HTML without {}",
+            "fix": "{t('sessions.actives')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('connexions.scurises') in HTML without {}",
+            "fix": "{t('connexions.scurises')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SettingsPage.tsx",
+            "error": "t('paramtres.de.la.plateforme') in HTML without {}",
+            "fix": "{t('paramtres.de.la.plateforme')}",
+            "line": 3
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('gestion.des.fournisseurs') in HTML without {}",
+            "fix": "{t('gestion.des.fournisseurs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('nouveau.fournisseur') in HTML without {}",
+            "fix": "{t('nouveau.fournisseur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('total') in HTML without {}",
+            "fix": "{t('total')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('actifs') in HTML without {}",
+            "fix": "{t('actifs')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('en.attente') in HTML without {}",
+            "fix": "{t('en.attente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('suspendus') in HTML without {}",
+            "fix": "{t('suspendus')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('tous.les.statuts') in HTML without {}",
+            "fix": "{t('tous.les.statuts')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('actif') in HTML without {}",
+            "fix": "{t('actif')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('en.attente') in HTML without {}",
+            "fix": "{t('en.attente')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('suspendu') in HTML without {}",
+            "fix": "{t('suspendu')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('produits') in HTML without {}",
+            "fix": "{t('produits')}",
+            "line": 1
+        },
+        {
+            "file": "src\\pages\\admin\\SuppliersPage.tsx",
+            "error": "t('commandes') in HTML without {}",
+            "fix": "{t('commandes')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\AdminTestPanel.tsx",
+            "error": "t('panel.de.test.admin') in HTML without {}",
+            "fix": "{t('panel.de.test.admin')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\AdminTestPanel.tsx",
+            "error": "t('utilisateur.actuel') in HTML without {}",
+            "fix": "{t('utilisateur.actuel')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\AdminTestPanel.tsx",
+            "error": "t('email.admin') in HTML without {}",
+            "fix": "{t('email.admin')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\AdminTestPanel.tsx",
+            "error": "t('mot.passe.admin') in HTML without {}",
+            "fix": "{t('mot.passe.admin')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\AdminTestPanel.tsx",
+            "error": "t('se.connecter.comme.admin') in HTML without {}",
+            "fix": "{t('se.connecter.comme.admin')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\AdminTestPanel.tsx",
+            "error": "t('crer.utilisateur.test') in HTML without {}",
+            "fix": "{t('crer.utilisateur.test')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\AdminTestPanel.tsx",
+            "error": "t('se.dconnecter') in HTML without {}",
+            "fix": "{t('se.dconnecter')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\CreateUserModal.tsx",
+            "error": "t('crer.un.nouvel.utilisateur') in HTML without {}",
+            "fix": "{t('crer.un.nouvel.utilisateur')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\CreateUserModal.tsx",
+            "error": "t('nom.complet') in HTML without {}",
+            "fix": "{t('nom.complet')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\CreateUserModal.tsx",
+            "error": "t('email') in HTML without {}",
+            "fix": "{t('email')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\CreateUserModal.tsx",
+            "error": "t('role') in HTML without {}",
+            "fix": "{t('role')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\CreateUserModal.tsx",
+            "error": "t('mot.de.passe') in HTML without {}",
+            "fix": "{t('mot.de.passe')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\CreateUserModal.tsx",
+            "error": "t('confirmer.le.mot.de.passe') in HTML without {}",
+            "fix": "{t('confirmer.le.mot.de.passe')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\CreateUserModal.tsx",
+            "error": "t('annuler') in HTML without {}",
+            "fix": "{t('annuler')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\QuickAdminLogin.tsx",
+            "error": "t('connexion.admin.rapide') in HTML without {}",
+            "fix": "{t('connexion.admin.rapide')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('systme.complet') in HTML without {}",
+            "fix": "{t('systme.complet')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('recommand') in HTML without {}",
+            "fix": "{t('recommand')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('admin.seulement') in HTML without {}",
+            "fix": "{t('admin.seulement')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('rapide') in HTML without {}",
+            "fix": "{t('rapide')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('2.comptes.admin') in HTML without {}",
+            "fix": "{t('2.comptes.admin')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('compte.fournisseur.test') in HTML without {}",
+            "fix": "{t('compte.fournisseur.test')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('compte.client.test') in HTML without {}",
+            "fix": "{t('compte.client.test')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('synchronisation.firebase') in HTML without {}",
+            "fix": "{t('synchronisation.firebase')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('journal.execution') in HTML without {}",
+            "fix": "{t('journal.execution')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('email') in HTML without {}",
+            "fix": "{t('email')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('mot.de.passe') in HTML without {}",
+            "fix": "{t('mot.de.passe')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('statut') in HTML without {}",
+            "fix": "{t('statut')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+            "error": "t('erreur.de.configuration') in HTML without {}",
+            "fix": "{t('erreur.de.configuration')}",
+            "line": 24
+        },
+        {
+            "file": "src\\components\\admin\\UserCreationTest.tsx",
+            "error": "t('tests.de.dbogage.firebase') in HTML without {}",
+            "fix": "{t('tests.de.dbogage.firebase')}",
+            "line": 1
+        },
+        {
+            "file": "src\\components\\admin\\UserResetPanel.tsx",
+            "error": "t('reinitialisation.utilisateurs') in HTML without {}",
+            "fix": "{t('reinitialisation.utilisateurs')}",
+            "line": 36
+        },
+        {
+            "file": "src\\components\\admin\\UserResetPanel.tsx",
+            "error": "t('rinitialisation.complte') in HTML without {}",
+            "fix": "{t('rinitialisation.complte')}",
+            "line": 36
+        },
+        {
+            "file": "src\\components\\admin\\UserResetPanel.tsx",
+            "error": "t('crer.comptes.essentiels') in HTML without {}",
+            "fix": "{t('crer.comptes.essentiels')}",
+            "line": 36
+        },
+        {
+            "file": "src\\components\\admin\\UserResetPanel.tsx",
+            "error": "t('supprimer.tous') in HTML without {}",
+            "fix": "{t('supprimer.tous')}",
+            "line": 36
+        },
+        {
+            "file": "src\\components\\admin\\UserResetPanel.tsx",
+            "error": "t('attention') in HTML without {}",
+            "fix": "{t('attention')}",
+            "line": 36
+        },
+        {
+            "file": "src\\components\\admin\\UserResetPanel.tsx",
+            "error": "t('resultats') in HTML without {}",
+            "fix": "{t('resultats')}",
+            "line": 36
+        },
+        {
+            "file": "src\\components\\admin\\UserResetPanel.tsx",
+            "error": "t('role') in HTML without {}",
+            "fix": "{t('role')}",
+            "line": 36
+        }
+    ]
+}

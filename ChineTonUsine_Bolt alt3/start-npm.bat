@@ -1,0 +1,6 @@
+@echo off
+echo 🔧 Redemarrage NPM avec repertoire force...
+cd /d "C:\Users\Mon PC\Desktop\ChineTonUsine_Bolt alt3\ChineTonUsine_Bolt alt3"
+echo 📁 Repertoire: %CD%
+echo 🚀 Demarrage Vite...
+npm run dev

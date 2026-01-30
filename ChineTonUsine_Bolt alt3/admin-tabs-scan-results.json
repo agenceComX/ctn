@@ -1,0 +1,650 @@
+[
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "{/* Formulaire de création personnalisée */}",
+    "type": "JSX content",
+    "context": ">\r\n            </div>>>\r\n\r\n            {/* Formulaire de création personnalisée */}\r\n            <<<>\r\n\r\n            {/*"
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "{isCreating ? 'Création...' : 'Créer ce Compte Admin'}",
+    "type": "JSX content",
+    "context": "y\"\r\n                >>>\r\n                    {isCreating ? 'Création...' : 'Créer ce Compte Admin'}\r\n                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "{isCreating ? 'Création...' : 'Créer Admin Par Défaut'}",
+    "type": "JSX content",
+    "context": "e\"\r\n                >>>\r\n                    {isCreating ? 'Création...' : 'Créer Admin Par Défaut'}\r\n                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "{isCreating ? 'Création...' : 'Créer Plusieurs Admins Test'}",
+    "type": "JSX content",
+    "context": "y\"\r\n                >>>\r\n                    {isCreating ? 'Création...' : 'Créer Plusieurs Admins Test'}\r\n                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "{/* Résultats */}\r\n            {results && (",
+    "type": "JSX content",
+    "context": ">\r\n            </div>>>\r\n\r\n            {/* Résultats */}\r\n            {results && (\r\n                <<<>\r\n\r\n            {/*"
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "Résultats :",
+    "type": "JSX content",
+    "context": " text-gray-900 mb-2\">>>Résultats :<<<>Résultats :</h4>\r\n "
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "{/* Accès rapide console */}",
+    "type": "JSX content",
+    "context": ">\r\n            </div>>>\r\n\r\n            {/* Accès rapide console */}\r\n            <<<>\r\n\r\n            {/*"
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "Création...",
+    "type": "String",
+    "context": "      {isCreating ? >>>Création...<<<'Création...' : 'Cré"
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "Créer ce Compte Admin",
+    "type": "String",
+    "context": "g ? 'Création...' : >>>Créer ce Compte Admin<<<'Créer ce Compte Adm"
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "Créer Admin Par Défaut",
+    "type": "String",
+    "context": "g ? 'Création...' : >>>Créer Admin Par Défaut<<<'Créer Admin Par Déf"
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": "Créer Plusieurs Admins Test",
+    "type": "String",
+    "context": "g ? 'Création...' : >>>Créer Plusieurs Admins Test<<<'Créer Plusieurs Adm"
+  },
+  {
+    "file": "src\\components\\admin\\AdminCreationPanel.tsx",
+    "text": ">Résultats :</h4>\r\n                    <pre className=",
+    "type": "String",
+    "context": "m text-gray-900 mb-2>>>>Résultats :</h4>\r\n                    <pre className=<<<\">Résultats :</h4>\r\n"
+  },
+  {
+    "file": "src\\components\\admin\\AdminDiagnosticPanel.tsx",
+    "text": "Résultats :",
+    "type": "JSX content",
+    "context": " text-gray-900 mb-2\">>>Résultats :<<<>Résultats :</h4>\r\n "
+  },
+  {
+    "file": "src\\components\\admin\\AdminDiagnosticPanel.tsx",
+    "text": "4. Déconnectez-vous et reconnectez-vous pour tester",
+    "type": "JSX content",
+    "context": "                 <li>>>4. Déconnectez-vous et reconnectez-vous pour tester<<<>4. Déconnectez-vous"
+  },
+  {
+    "file": "src\\components\\admin\\AdminDiagnosticPanel.tsx",
+    "text": ">Résultats :</h4>\r\n                    <pre className=",
+    "type": "String",
+    "context": "m text-gray-900 mb-2>>>>Résultats :</h4>\r\n                    <pre className=<<<\">Résultats :</h4>\r\n"
+  },
+  {
+    "file": "src\\components\\admin\\CreateUserModal.tsx",
+    "text": "{loading ? t('creation.en.cours') : 'Créer l\\'utilisateur'}",
+    "type": "JSX content",
+    "context": "                    >>>\r\n                            {loading ? t('creation.en.cours') : 'Créer l\\'utilisateur'}\r\n                        <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\CreateUserModal.tsx",
+    "text": "administrateur pour créer un utilisateur.",
+    "type": "String",
+    "context": "connecté en tant qu\\>>>administrateur pour créer un utilisateur.<<<'administrateur pour"
+  },
+  {
+    "file": "src\\components\\admin\\CreateUserModal.tsx",
+    "text": "Erreur lors de la création:",
+    "type": "String",
+    "context": "      console.error(>>>Erreur lors de la création:<<<'Erreur lors de la c"
+  },
+  {
+    "file": "src\\components\\admin\\CreateUserModal.tsx",
+    "text": "Erreur lors de la création de l\\",
+    "type": "String",
+    "context": "etErrors({ general: >>>Erreur lors de la création de l\\<<<'Erreur lors de la c"
+  },
+  {
+    "file": "src\\components\\admin\\QuickAdminLogin.tsx",
+    "text": "✅ Connecté en tant que: {currentUser.email}",
+    "type": "JSX content",
+    "context": "ame=\"text-green-600\">>>\r\n                    ✅ Connecté en tant que: {currentUser.email}\r\n                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\QuickAdminLogin.tsx",
+    "text": "✅ Connexion réussie ! Vous pouvez maintenant créer des utilisateurs.",
+    "type": "String",
+    "context": "         setMessage(>>>✅ Connexion réussie ! Vous pouvez maintenant créer des utilisateurs.<<<'✅ Connexion réussie"
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "Système Ultime d'Utilisateurs",
+    "type": "JSX content",
+    "context": "xt text-transparent\">>>\r\n                        Système Ultime d'Utilisateurs\r\n                    <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "{/* Fonctionnalités */}",
+    "type": "JSX content",
+    "context": ">\r\n            </div>>>\r\n\r\n            {/* Fonctionnalités */}\r\n            <<<>\r\n\r\n            {/*"
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "Le système complet configure automatiquement :",
+    "type": "JSX content",
+    "context": "4 text-yellow-500\" />>>\r\n                    Le système complet configure automatiquement :\r\n                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "{/* Zone de résultats */}\r\n            {results && (",
+    "type": "JSX content",
+    "context": ">\r\n            </div>>>\r\n\r\n            {/* Zone de résultats */}\r\n            {results && (\r\n                <<<>\r\n\r\n            {/*"
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "🎉 Système configuré avec succès !",
+    "type": "JSX content",
+    "context": " items-center gap-2\">>>\r\n                                🎉 Système configuré avec succès !\r\n                                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "🔗 Prochaines étapes :",
+    "type": "JSX content",
+    "context": "             <strong>>>🔗 Prochaines étapes :<<<>🔗 Prochaines étape"
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "3. Accédez au tableau de bord admin",
+    "type": "JSX content",
+    "context": "               <br />>>\r\n                                    3. Accédez au tableau de bord admin\r\n                                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "💡 Rechargez la page et réessayez, ou utilisez la console du navigateur.",
+    "type": "JSX content",
+    "context": "ed-600 text-sm mt-2\">>>\r\n                                💡 Rechargez la page et réessayez, ou utilisez la console du navigateur.\r\n                            <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "🚀 Démarrage du système ultime...\\n",
+    "type": "String",
+    "context": "\n        setResults(>>>🚀 Démarrage du système ultime...\\n<<<'🚀 Démarrage du sys"
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "✅ Services Firebase détectés\\n",
+    "type": "String",
+    "context": "ults(prev => prev + >>>✅ Services Firebase détectés\\n<<<'✅ Services Firebase"
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": "\\n👥 Création des comptes utilisateurs...\\n",
+    "type": "String",
+    "context": "ults(prev => prev + >>>\\n👥 Création des comptes utilisateurs...\\n<<<'\\n👥 Création des c"
+  },
+  {
+    "file": "src\\components\\admin\\UltimateUserPanel.tsx",
+    "text": ">\r\n                        Système Ultime d",
+    "type": "String",
+    "context": "ext text-transparent>>>>\r\n                        Système Ultime d<<<\">\r\n                "
+  },
+  {
+    "file": "src\\components\\admin\\UserCreationTest.tsx",
+    "text": "🧪 Test de création d\\",
+    "type": "String",
+    "context": "        console.log(>>>🧪 Test de création d\\<<<'🧪 Test de création"
+  },
+  {
+    "file": "src\\components\\admin\\UserResetPanel.tsx",
+    "text": "prev + '\\n✅ Comptes essentiels créés !\\n');\r\n        setIsCreating(false);\r\n    };\r\n\r\n    return (",
+    "type": "JSX content",
+    "context": "   setResults(prev =>>> prev + '\\n✅ Comptes essentiels créés !\\n');\r\n        setIsCreating(false);\r\n    };\r\n\r\n    return (\r\n        <<<> prev + '\\n✅ Compte"
+  },
+  {
+    "file": "src\\components\\admin\\UserResetPanel.tsx",
+    "text": "{/* Zone de résultats */}\r\n            {results && (",
+    "type": "JSX content",
+    "context": ">\r\n            </div>>>\r\n\r\n            {/* Zone de résultats */}\r\n            {results && (\r\n                <<<>\r\n\r\n            {/*"
+  },
+  {
+    "file": "src\\components\\admin\\UserResetPanel.tsx",
+    "text": "Comptes créés ({createdAccounts.length})",
+    "type": "JSX content",
+    "context": "text-green-800 mb-2\">>>\r\n                                Comptes créés ({createdAccounts.length})\r\n                            <<<>\r\n                 "
+  },
+  {
+    "file": "src\\components\\admin\\UserResetPanel.tsx",
+    "text": "🚀 Début de la réinitialisation complète...\\n\\n",
+    "type": "String",
+    "context": "\n        setResults(>>>🚀 Début de la réinitialisation complète...\\n\\n<<<'🚀 Début de la réin"
+  },
+  {
+    "file": "src\\pages\\admin\\AlertsPage.tsx",
+    "text": "{/* En-tête */}",
+    "type": "JSX content",
+    "context": "Name=\"space-y-6 p-6\">>>\r\n                {/* En-tête */}\r\n                <<<>\r\n                {"
+  },
+  {
+    "file": "src\\pages\\admin\\AlertsPage.tsx",
+    "text": "Surveillez et gérez toutes les alertes système en temps réel",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n                        Surveillez et gérez toutes les alertes système en temps réel\r\n                    <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\AlertsPage.tsx",
+    "text": "Plusieurs tentatives de connexion échouées depuis l\\",
+    "type": "String",
+    "context": "           message: >>>Plusieurs tentatives de connexion échouées depuis l\\<<<'Plusieurs tentative"
+  },
+  {
+    "file": "src\\pages\\admin\\AlertsPage.tsx",
+    "text": ">\r\n                {/* En-tête */}\r\n                <div className=",
+    "type": "String",
+    "context": "sName=\"space-y-6 p-6>>>>\r\n                {/* En-tête */}\r\n                <div className=<<<\">\r\n                "
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": "{/* En-tête */}",
+    "type": "JSX content",
+    "context": "lassName=\"space-y-6\">>>\r\n        {/* En-tête */}\r\n        <<<>\r\n        {/* En-tê"
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": "Gérez les conteneurs et leurs capacités",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n              Gérez les conteneurs et leurs capacités\r\n            <<<>\r\n              Gér"
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": "{/* Modal de création/édition */}\r\n      {showCreateModal && (",
+    "type": "JSX content",
+    "context": " </div>\r\n      </div>>>\r\n\r\n      {/* Modal de création/édition */}\r\n      {showCreateModal && (\r\n        <<<>\r\n\r\n      {/* Modal"
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": "Lieu d'arrivée",
+    "type": "JSX content",
+    "context": ":text-gray-300 mb-2\">>>\r\n                    Lieu d'arrivée\r\n                  <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": "Capacité totale (CBM)",
+    "type": "JSX content",
+    "context": ":text-gray-300 mb-2\">>>\r\n                    Capacité totale (CBM)\r\n                  <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": "Capacité utilisée (CBM)",
+    "type": "JSX content",
+    "context": ":text-gray-300 mb-2\">>>\r\n                    Capacité utilisée (CBM)\r\n                  <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": ">\r\n        {/* En-tête */}\r\n        <div className=",
+    "type": "String",
+    "context": "className=\"space-y-6>>>>\r\n        {/* En-tête */}\r\n        <div className=<<<\">\r\n        {/* En-t"
+  },
+  {
+    "file": "src\\pages\\admin\\ContainersManagementPage.tsx",
+    "text": "arrivée\r\n                  </label>\r\n                  <input\r\n                    type=",
+    "type": "String",
+    "context": "              Lieu d>>>arrivée\r\n                  </label>\r\n                  <input\r\n                    type=<<<'arrivée\r\n          "
+  },
+  {
+    "file": "src\\pages\\admin\\DashboardPage.tsx",
+    "text": "Êtes-vous sûr de vouloir supprimer l'utilisateur",
+    "type": "JSX content",
+    "context": "\"text-gray-700 mb-4\">>>\n              Êtes-vous sûr de vouloir supprimer l'utilisateur <<<>\n              Êtes"
+  },
+  {
+    "file": "src\\pages\\admin\\DashboardPage.tsx",
+    "text": "? Cette action est irréversible.",
+    "type": "JSX content",
+    "context": "tedUser.email}</span>>> ? Cette action est irréversible.\n            <<<> ? Cette action est"
+  },
+  {
+    "file": "src\\pages\\admin\\DashboardPage.tsx",
+    "text": ">\n              Êtes-vous sûr de vouloir supprimer l",
+    "type": "String",
+    "context": "=\"text-gray-700 mb-4>>>>\n              Êtes-vous sûr de vouloir supprimer l<<<\">\n              Ête"
+  },
+  {
+    "file": "src\\pages\\admin\\DashboardPage.tsx",
+    "text": ">\n                Êtes-vous sûr de vouloir supprimer l",
+    "type": "String",
+    "context": "=\"text-gray-700 mb-4>>>>\n                Êtes-vous sûr de vouloir supprimer l<<<\">\n                Ê"
+  },
+  {
+    "file": "src\\pages\\admin\\DatabasePage.tsx",
+    "text": "{/* En-tête */}",
+    "type": "JSX content",
+    "context": "Name=\"space-y-6 p-6\">>>\r\n                {/* En-tête */}\r\n                <<<>\r\n                {"
+  },
+  {
+    "file": "src\\pages\\admin\\DatabasePage.tsx",
+    "text": "Surveillez et gérez votre base de données, créez des sauvegardes et analysez les performances",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n                        Surveillez et gérez votre base de données, créez des sauvegardes et analysez les performances\r\n                    <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\DatabasePage.tsx",
+    "text": "{/* Statistiques générales */}",
+    "type": "JSX content",
+    "context": "               </div>>>\r\n\r\n                {/* Statistiques générales */}\r\n                <<<>\r\n\r\n               "
+  },
+  {
+    "file": "src\\pages\\admin\\DatabasePage.tsx",
+    "text": "Création en cours...",
+    "type": "JSX content",
+    "context": " h-4 animate-spin\" />>>\r\n                                        Création en cours...\r\n                                    <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\DatabasePage.tsx",
+    "text": "{/* État des tables */}",
+    "type": "JSX content",
+    "context": "               </div>>>\r\n\r\n                {/* État des tables */}\r\n                <<<>\r\n\r\n               "
+  },
+  {
+    "file": "src\\pages\\admin\\DatabasePage.tsx",
+    "text": "État des Tables",
+    "type": "JSX content",
+    "context": "900 dark:text-white\">>>\r\n                            État des Tables\r\n                        <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\DatabasePage.tsx",
+    "text": ">\r\n                {/* En-tête */}\r\n                <BackButton to=",
+    "type": "String",
+    "context": "sName=\"space-y-6 p-6>>>>\r\n                {/* En-tête */}\r\n                <BackButton to=<<<\">\r\n                "
+  },
+  {
+    "file": "src\\pages\\admin\\DocumentsPage.tsx",
+    "text": "Gérez tous les documents de la plateforme",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n              Gérez tous les documents de la plateforme\r\n            <<<>\r\n              Gér"
+  },
+  {
+    "file": "src\\pages\\admin\\DocumentsPage.tsx",
+    "text": "{doc.downloads} téléchargements",
+    "type": "JSX content",
+    "context": "Download size={12} />>>\r\n                            {doc.downloads} téléchargements\r\n                          <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\DocumentsPage.tsx",
+    "text": "électronique",
+    "type": "String",
+    "context": "gs: ['fournisseur', >>>électronique<<<'électronique', 'sha"
+  },
+  {
+    "file": "src\\pages\\admin\\DocumentsPage.tsx",
+    "text": "Certificats de qualité pour le Q4 2023",
+    "type": "String",
+    "context": "\n      description: >>>Certificats de qualité pour le Q4 2023<<<'Certificats de qual"
+  },
+  {
+    "file": "src\\pages\\admin\\ModerationPage.tsx",
+    "text": "Gérez les signalements et modérez le contenu de la plateforme",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n            Gérez les signalements et modérez le contenu de la plateforme\r\n          <<<>\r\n            Gérez"
+  },
+  {
+    "file": "src\\pages\\admin\\ModerationPage.tsx",
+    "text": "Signalé par: {item.reportedBy}",
+    "type": "JSX content",
+    "context": "               <span>>>Signalé par: {item.reportedBy}<<<>Signalé par: {item."
+  },
+  {
+    "file": "src\\pages\\admin\\ModerationPage.tsx",
+    "text": "Erreur lors du chargement des éléments",
+    "type": "String",
+    "context": "ror ? err.message : >>>Erreur lors du chargement des éléments<<<'Erreur lors du char"
+  },
+  {
+    "file": "src\\pages\\admin\\OrdersPage.tsx",
+    "text": "Suivez et gérez toutes les commandes de la plateforme",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n              Suivez et gérez toutes les commandes de la plateforme\r\n            <<<>\r\n              Sui"
+  },
+  {
+    "file": "src\\pages\\admin\\OrdersPage.tsx",
+    "text": "321 Rue de la Beauté, 33000 Bordeaux, France",
+    "type": "String",
+    "context": "   shippingAddress: >>>321 Rue de la Beauté, 33000 Bordeaux, France<<<'321 Rue de la Beaut"
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "{/* En-tête */}",
+    "type": "JSX content",
+    "context": "x-4 sm:px-6 lg:px-8\">>>\r\n                {/* En-tête */}\r\n                <<<>\r\n                {"
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Interface sécurisée pour la gestion des comptes utilisateurs",
+    "type": "JSX content",
+    "context": "\"mt-2 text-gray-600\">>>\r\n                                Interface sécurisée pour la gestion des comptes utilisateurs\r\n                            <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "{/* Création des utilisateurs essentiels */}",
+    "type": "JSX content",
+    "context": "d-cols-2 gap-6 mb-8\">>>\r\n                    {/* Création des utilisateurs essentiels */}\r\n                    <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Créer les comptes administrateurs essentiels pour la production (admin principal, backup, support).",
+    "type": "JSX content",
+    "context": "\"text-gray-600 mb-4\">>>\r\n                            Créer les comptes administrateurs essentiels pour la production (admin principal, backup, support).\r\n                        <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Création en cours...",
+    "type": "JSX content",
+    "context": "animate-spin mr-2\" />>>\r\n                                    Création en cours...\r\n                                <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Supprime TOUS les utilisateurs existants. Opération irréversible.",
+    "type": "JSX content",
+    "context": "rong>DANGER:</strong>>> Supprime TOUS les utilisateurs existants. Opération irréversible.\r\n                        <<<> Supprime TOUS les "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "{/* Création d'utilisateur individuel */}",
+    "type": "JSX content",
+    "context": "               </div>>>\r\n\r\n                {/* Création d'utilisateur individuel */}\r\n                <<<>\r\n\r\n               "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Rôle *",
+    "type": "JSX content",
+    "context": " text-gray-700 mb-2\">>>\r\n                                            Rôle *\r\n                                        <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Création...",
+    "type": "JSX content",
+    "context": "animate-spin mr-2\" />>>\r\n                                                Création...\r\n                                            <<<>\r\n                 "
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "});\r\n\r\n    // Vérifier les permissions\r\n    if (!user || user.role !==",
+    "type": "String",
+    "context": "',\r\n        phone: '>>>\r\n    });\r\n\r\n    // Vérifier les permissions\r\n    if (!user || user.role !== <<<'\r\n    });\r\n\r\n    //"
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Erreur chargement résumé:",
+    "type": "String",
+    "context": "      console.error(>>>Erreur chargement résumé:<<<'Erreur chargement r"
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": "Erreur création utilisateur:",
+    "type": "String",
+    "context": "      console.error(>>>Erreur création utilisateur:<<<'Erreur création uti"
+  },
+  {
+    "file": "src\\pages\\admin\\ProductionUserManagement.tsx",
+    "text": ">\r\n                {/* En-tête */}\r\n                <div className=",
+    "type": "String",
+    "context": "px-4 sm:px-6 lg:px-8>>>>\r\n                {/* En-tête */}\r\n                <div className=<<<\">\r\n                "
+  },
+  {
+    "file": "src\\pages\\admin\\ReportsPage.tsx",
+    "text": "Évolution des Revenus",
+    "type": "JSX content",
+    "context": "900 dark:text-white\">>>\r\n                Évolution des Revenus\r\n              <<<>\r\n                É"
+  },
+  {
+    "file": "src\\pages\\admin\\ReportsPage.tsx",
+    "text": "Évolution des Commandes",
+    "type": "JSX content",
+    "context": "900 dark:text-white\">>>\r\n                Évolution des Commandes\r\n              <<<>\r\n                É"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "Désactive l'accès public au site",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n            Désactive l'accès public au site\r\n          <<<>\r\n            Désac"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "Délai d'expiration de session (minutes)",
+    "type": "JSX content",
+    "context": ":text-gray-300 mb-2\">>>\r\n              Délai d'expiration de session (minutes)\r\n            <<<>\r\n              Dél"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "Durée de verrouillage (minutes)",
+    "type": "JSX content",
+    "context": ":text-gray-300 mb-2\">>>\r\n              Durée de verrouillage (minutes)\r\n            <<<>\r\n              Dur"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "{/* Contrôle d'accès et surveillance */}",
+    "type": "JSX content",
+    "context": " </div>\r\n      </div>>>\r\n\r\n      {/* Contrôle d'accès et surveillance */}\r\n      <<<>\r\n\r\n      {/* Contr"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "Adresses IP autorisées (une par ligne)",
+    "type": "JSX content",
+    "context": ":text-gray-300 mb-2\">>>\r\n                Adresses IP autorisées (une par ligne)\r\n              <<<>\r\n                A"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "Délai d'expiration admin (minutes)",
+    "type": "JSX content",
+    "context": ":text-gray-300 mb-2\">>>\r\n              Délai d'expiration admin (minutes)\r\n            <<<>\r\n              Dél"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "{/* Statistiques de sécurité en temps réel */}",
+    "type": "JSX content",
+    "context": " </div>\r\n      </div>>>\r\n\r\n      {/* Statistiques de sécurité en temps réel */}\r\n      <<<>\r\n\r\n      {/* Stati"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": "Configurez les paramètres généraux de la plateforme",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n              Configurez les paramètres généraux de la plateforme\r\n            <<<>\r\n              Con"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": ">\r\n            Désactive l",
+    "type": "String",
+    "context": "0 dark:text-gray-400>>>>\r\n            Désactive l<<<\">\r\n            Désa"
+  },
+  {
+    "file": "src\\pages\\admin\\SettingsPage.tsx",
+    "text": ">\r\n              Délai d",
+    "type": "String",
+    "context": "k:text-gray-300 mb-2>>>>\r\n              Délai d<<<\">\r\n              Dé"
+  },
+  {
+    "file": "src\\pages\\admin\\SuppliersPage.tsx",
+    "text": "Gérez tous les fournisseurs de la plateforme",
+    "type": "JSX content",
+    "context": " dark:text-gray-400\">>>\r\n              Gérez tous les fournisseurs de la plateforme\r\n            <<<>\r\n              Gér"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": ")}\r\n\r\n        {/* Test Component - SÉCURISÉS SEULEMENT (pas de Firebase Auth) */}",
+    "type": "JSX content",
+    "context": "/p>\r\n          </div>>>\r\n        )}\r\n\r\n        {/* Test Component - SÉCURISÉS SEULEMENT (pas de Firebase Auth) */}\r\n        <<<>\r\n        )}\r\n\r\n   "
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": ";\r\n// Types pour la création d",
+    "type": "String",
+    "context": "../hooks/useUserSync>>>;\r\n// Types pour la création d<<<';\r\n// Types pour la"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": ";\r\n// Imports Firebase pour la création manuelle\r\nimport { doc, setDoc } from",
+    "type": "String",
+    "context": "ts/ToastNotification>>>;\r\n// Imports Firebase pour la création manuelle\r\nimport { doc, setDoc } from <<<';\r\n// Imports Fireb"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "� Chargement des utilisateurs depuis la base de données",
+    "type": "String",
+    "context": "\r\n      console.log(>>>� Chargement des utilisateurs depuis la base de données<<<'� Chargement des ut"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "� Utilisateurs récupérés:",
+    "type": "String",
+    "context": "\r\n      console.log(>>>� Utilisateurs récupérés:<<<'� Utilisateurs récu"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "✅ Liste rechargée avec succès",
+    "type": "String",
+    "context": "\r\n      console.log(>>>✅ Liste rechargée avec succès<<<'✅ Liste rechargée a"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "🛡️ Initialisation sécurisée des utilisateurs de test (Firestore seulement)",
+    "type": "String",
+    "context": "\r\n      console.log(>>>🛡️ Initialisation sécurisée des utilisateurs de test (Firestore seulement)<<<'🛡️ Initialisation "
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "🛡️ SOLUTION: Création utilisateur Firestore SEULEMENT - pas de Firebase Auth",
+    "type": "String",
+    "context": "\r\n      console.log(>>>🛡️ SOLUTION: Création utilisateur Firestore SEULEMENT - pas de Firebase Auth<<<'🛡️ SOLUTION: Créat"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "👤 Admin connecté avant:",
+    "type": "String",
+    "context": "\r\n      console.log(>>>👤 Admin connecté avant:<<<'👤 Admin connecté a"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "✅ Utilisateur créé dans Firestore avec succès",
+    "type": "String",
+    "context": "\r\n      console.log(>>>✅ Utilisateur créé dans Firestore avec succès<<<'✅ Utilisateur créé "
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "👤 Admin connecté après:",
+    "type": "String",
+    "context": "\r\n      console.log(>>>👤 Admin connecté après:<<<'👤 Admin connecté a"
+  },
+  {
+    "file": "src\\pages\\admin\\UsersPage.tsx",
+    "text": "❌ Erreur création utilisateur:",
+    "type": "String",
+    "context": "      console.error(>>>❌ Erreur création utilisateur:<<<'❌ Erreur création u"
+  }
+]

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Nouvelles Images</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .test-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .test-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .success {
+            border-color: green;
+        }
+
+        .error {
+            border-color: red;
+        }
+
+        .status {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .url {
+            font-size: 12px;
+            color: #666;
+            word-break: break-all;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Test des Nouvelles Sources d'Images</h1>
+
+    <div id="test-container" class="test-grid">
+        <!-- Les images seront ajoutées ici -->
+    </div>
+
+    <script>
+        const testImages = [
+            {
+                name: 'Powerbank',
+                url: 'https://cdn.pixabay.com/photo/2019/06/28/13/13/power-bank-4305684_960_720.jpg'
+            },
+            {
+                name: 'Chargeur',
+                url: 'https://cdn.pixabay.com/photo/2017/08/29/11/22/charger-2692440_960_720.jpg'
+            },
+            {
+                name: 'Écouteurs',
+                url: 'https://cdn.pixabay.com/photo/2017/08/10/08/47/headphones-2619212_960_720.jpg'
+            },
+            {
+                name: 'Smartphone',
+                url: 'https://cdn.pixabay.com/photo/2016/12/09/11/33/smartphone-1894723_960_720.jpg'
+            },
+            {
+                name: 'Montre Connectée',
+                url: 'https://cdn.pixabay.com/photo/2015/09/09/19/48/smartwatch-933209_960_720.jpg'
+            },
+            {
+                name: 'Lunettes',
+                url: 'https://cdn.pixabay.com/photo/2017/07/31/11/22/glasses-2557958_960_720.jpg'
+            },
+            {
+                name: 'Housse Téléphone',
+                url: 'https://cdn.pixabay.com/photo/2017/01/13/01/22/mobile-phone-1976104_960_720.jpg'
+            },
+            {
+                name: 'Fallback Placeholder',
+                url: 'https://via.placeholder.com/800x800/e2e8f0/64748b?text=Produit'
+            }
+        ];
+
+        const container = document.getElementById('test-container');
+
+        testImages.forEach((item, index) => {
+            const div = document.createElement('div');
+            div.className = 'test-item';
+
+            const img = document.createElement('img');
+            img.src = item.url;
+            img.className = 'test-image';
+            img.alt = item.name;
+
+            const title = document.createElement('h3');
+            title.textContent = item.name;
+
+            const status = document.createElement('div');
+            status.className = 'status';
+            status.textContent = 'Chargement...';
+
+            const url = document.createElement('div');
+            url.className = 'url';
+            url.textContent = item.url;
+
+            img.onload = () => {
+                div.classList.add('success');
+                status.textContent = '✅ Chargée avec succès';
+                status.style.color = 'green';
+                console.log(`✅ ${item.name} chargée:`, item.url);
+            };
+
+            img.onerror = () => {
+                div.classList.add('error');
+                status.textContent = '❌ Erreur de chargement';
+                status.style.color = 'red';
+                console.log(`❌ Erreur ${item.name}:`, item.url);
+            };
+
+            div.appendChild(title);
+            div.appendChild(img);
+            div.appendChild(status);
+            div.appendChild(url);
+            container.appendChild(div);
+        });
+    </script>
+</body>
+
+</html>
